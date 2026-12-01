@@ -130,6 +130,8 @@ nav h1{
 }
 .article_links {
     font-size: 2rem;
+    color: black;
+    font-style: none;
 }
 .link_img {
     display: flex;
@@ -139,4 +141,7 @@ nav h1{
 img {
     border-radius: 2em;
     width: 18.5em;
+}
+.lil_info {
+    font-size: 1rem;
 }
