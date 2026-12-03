@@ -338,3 +338,61 @@ align-items: center;
     align-items: center;
     font-size: 2rem
 }
+.bigplan {
+    background-image: url(https://drive.google.com/file/d/1KUwDrbe4kqXBkA9Zsi76SM21g5F5k0DK/view);
+    border: 2px solid black;
+    min-width: 40%;
+    min-height: 15em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1em;
+}
+.mediumplan1 {
+    padding: .25em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 25em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202842;
+    
+}
+.mediumplan1 p {
+    font-size: x-small;
+    text-transform: none
+}
+.minip {
+    font-size: x-small;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.smallplan1 {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    align-items: center;
+    padding: 0em 1em 0em 1em;
+}
+.toggle {
+    border-radius: 2em;
+    min-width: 2.5em;
+    min-height: 1.25em;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.fa-circle{
+    color: white;
+    cursor: pointer;
+}
+.mediumplan2 {
+    border: 1px solid black;
+}
+.smallplan2 {
+    border: 1px solid black;
+}
