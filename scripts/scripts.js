@@ -8,7 +8,7 @@ comment
 
 // script.js
 // Welcome to JavaScript!
-console.log("JavaScript file loaded successfully!");
+// console.log("JavaScript file loaded successfully!");
 
 
 // console.log('Hello World')       // Same as print() in python
@@ -99,20 +99,20 @@ const slope2 = (x1, y1, x2, y2) => {
 const tipCalculator = (billAmnt, tipPercent) => billAmnt*tipPercent/100
 
 const tip = tipCalculator(100,20)
-console.log(`The tip is ${tip}`) // String litertal
+// console.log(`The tip is ${tip}`) // String litertal
 
 function fahrenheitToCelsius(f, f1) {
     const celsius = [(f-32)*(5/9), (f1-32)*(5/9)]
     return celsius
 }
 const ctemp = fahrenheitToCelsius(68, 212)
-console.log(`Your first temperature is ${ctemp[0]} and second temperature is ${ctemp[1]}`)
+// console.log(`Your first temperature is ${ctemp[0]} and second temperature is ${ctemp[1]}`)
 
 
 const milesToKilometers = (m, m1) => [m*1.609, m1*1.609]
 
 const kdist = milesToKilometers(5, 26.2)
-console.log(`Your first distance is ${kdist[0]} and second distance is ${kdist[1]}`)
+// console.log(`Your first distance is ${kdist[0]} and second distance is ${kdist[1]}`)
 
 function calcualateTotalCost(p,tr,sf) {
     const tc = p + (p*tr)+ sf
@@ -120,4 +120,19 @@ function calcualateTotalCost(p,tr,sf) {
 }
 const total_cost = calcualateTotalCost(50,0.06,8)
 
-console.log(`Your total cost is ${total_cost} including shipping fee.`)
+// console.log(`Your total cost is ${total_cost} including shipping fee.`)
+
+// instead of negative numbers for end indexs use:
+// listname[listname.length - 1]
+const myplaylist = ["Unforgetable", "Purple Smoke", "Hennyinmytea", "Amnesia"]
+console.log(myplaylist)
+console.log(myplaylist[0])
+console.log(myplaylist[2])
+console.log(myplaylist[myplaylist.length - 1])
+myplaylist.push("lights_burns_dimmer")
+myplaylist.unshift("Spaceship")
+console.log(myplaylist,myplaylist.length)
+const removedsong = myplaylist.pop()
+console.log(removedsong)
+myplaylist[1] = "Flashing Lights"
+console.log(myplaylist)

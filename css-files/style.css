@@ -449,7 +449,7 @@ align-items: center;
 .smpm p {
     font-size: x-small;
 }
-.smallplan4 {
+.smalllplan4 {
     border: 1px solid black;
     border-radius: 2em;
     background-color: rgb(242, 242, 209);
@@ -460,4 +460,9 @@ align-items: center;
     font-size: x-small;
     text-transform: none;
     color: #202842;
+}
+.smallplan4 {
+    border: 1px solid black;
+    text-align: center;
+    font-size: small;
 }
