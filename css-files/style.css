@@ -527,6 +527,7 @@ align-items: center;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
+    text-align: left;
     gap: 5em;
 }
 .personbox h1 {
@@ -578,7 +579,7 @@ align-items: center;
     font-size: 6.5em;
     right: 10%;
     bottom: 10%;
-    border-radius: 2em;
     padding: .25em;
     color: #242e4c;
+
 }
