@@ -527,7 +527,6 @@ align-items: center;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
-    text-align: left;
     gap: 5em;
 }
 .personbox h1 {
