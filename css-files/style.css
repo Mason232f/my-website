@@ -510,6 +510,29 @@ align-items: center;
     color: #242e4c;
     font-size: 3.5em;
 }
+.mes_middle {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin-bottom: 4em;
+}
+.messmidp {
+    text-transform: none;
+    font-size: xx-large;
+    color: #6b748d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.personbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5em;
+}
+.personbox h1 {
+    font-size: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
 .mes_bottom {
     display: flex;
     flex-direction: row;
@@ -518,9 +541,44 @@ align-items: center;
     font-family: Arial, Helvetica, sans-serif;
     color: #242e4c;
     font-size: 3.5em;
+    margin-bottom: .5em;
 }
 .contactpfp {
     border-radius: 8em;
     width: 10em;
     height: 10em;
+}
+.fa-comments {
+    position: fixed;
+    font-size: 1.5em;
+    left: 15%;
+    bottom: 25px;
+    padding: .08em;
+    border-radius: 1em;
+    background-color: #ffffff;
+}
+.fa-circle-user {
+    position: fixed;
+    font-size: 1.5em;
+    right: 15%;
+    bottom: 25px;
+    border-radius: 3em;
+    background-color: #ffffff;
+}
+.fa-user-group {
+    position: fixed;
+    font-size: 1.5em;
+    right: 43%;
+    bottom: 25px;
+    border-radius: .2em;
+    background-color: #ffffff;
+}
+.fa-square-pen {
+    position: fixed;
+    font-size: 6.5em;
+    right: 12%;
+    bottom: 10%;
+    border-radius: 2em;
+    padding: .25em;
+    color: #242e4c;
 }
