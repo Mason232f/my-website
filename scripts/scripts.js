@@ -124,15 +124,48 @@ const total_cost = calcualateTotalCost(50,0.06,8)
 
 // instead of negative numbers for end indexs use:
 // listname[listname.length - 1]
-const myplaylist = ["Unforgetable", "Purple Smoke", "Hennyinmytea", "Amnesia"]
-console.log(myplaylist)
-console.log(myplaylist[0])
-console.log(myplaylist[2])
-console.log(myplaylist[myplaylist.length - 1])
-myplaylist.push("lights_burns_dimmer")
-myplaylist.unshift("Spaceship")
-console.log(myplaylist,myplaylist.length)
-const removedsong = myplaylist.pop()
-console.log(removedsong)
-myplaylist[1] = "Flashing Lights"
-console.log(myplaylist)
+
+// song java script
+// const myplaylist = ["Unforgetable", "Purple Smoke", "Hennyinmytea", "Amnesia"]
+// console.log(myplaylist)
+// console.log(myplaylist[0])
+// console.log(myplaylist[2])
+// console.log(myplaylist[myplaylist.length - 1])
+// myplaylist.push("lights_burns_dimmer")
+// myplaylist.unshift("Spaceship")
+// console.log(myplaylist,myplaylist.length)
+// const removedsong = myplaylist.pop()
+// console.log(removedsong)
+// myplaylist[1] = "Flashing Lights"
+// console.log(myplaylist)
+
+
+// Stadard for Loop
+
+// const classes = ["HTMl", "CSS", "JavaScript", "Databases"];
+// let total = 0
+
+
+// for (let i = 0; i < classes.length; i++) {
+//     console.log(`Coding Language: ${classes[i]}`)
+//     total += 1
+// }
+// console.log(total)
+
+
+// looping activity
+
+const dataset = [88, 94, 76, 100, 82, 91]
+let totalpoints = 0
+let avg = 0
+let highscore = 0
+for (let i = 0; i < dataset.length; i++) {
+    totalpoints += dataset[i]
+    avg = totalpoints/dataset.length+1
+    if (dataset[i] > highscore) {
+        highscore = dataset[i]
+    }
+}
+console.log(`Total Points: ${totalpoints}`)
+console.log(`Class Average: ${avg}`)
+console.log(`Highest Score: ${highscore}%`)

@@ -580,5 +580,23 @@ align-items: center;
     bottom: 10%;
     padding: .25em;
     color: #242e4c;
-
+}
+.fa-circle {
+    font-size: 2em;
+    right: 10%;
+    bottom: 10%;
+    padding: .25em;
+    color: #143db8;
+}
+.user_notif {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+.messmidpn {
+    text-transform: none;
+    font-size: xx-large;
+    color: #131825;
+    font-family: Arial, Helvetica, sans-serif;
 }
